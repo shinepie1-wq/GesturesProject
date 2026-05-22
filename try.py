@@ -111,12 +111,12 @@ def main():
                 print("Рука не обнаружена. Покажите жест перед камерой и нажмите 'p'.")
 
 
-    # Освобождаем ресурсы
+        cv2.imshow("Распознавание жестов", frame)
+
     cap.release()
     cv2.destroyAllWindows()
     print("Программа завершена.")
 
 if __name__ == "__main__":
     main()
-
 
