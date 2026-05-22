@@ -110,27 +110,6 @@ def main():
             else:
                 print("Рука не обнаружена. Покажите жест перед камерой и нажмите 'p'.")
 
-        # Отображаем предсказание на кадре, если оно есть
-        if show_prediction:
-            # Текст с жестом и точностью
-            text = f"Жест: {predicted_gesture} ({confidence:.1f}%)"
-            cv2.putText(
-                frame,
-                text,
-                (10, 30),
-                cv2.FONT_HERSHEY_SIMPLEX,
-                1.0,
-                (0, 255, 0),  # Зелёный цвет для успешного распознавания
-                2
-            )
-        else:
-            # Подсказка на экране: что делать
-            cv2.putText(
-                frame,
-                "Type 'p' to recognise gesture",
-            )
-
-        cv2.imshow("Распознавание жестов", frame)
 
     # Освобождаем ресурсы
     cap.release()
